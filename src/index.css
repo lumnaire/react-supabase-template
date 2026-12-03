@@ -1,0 +1,14 @@
+/* index.css — global styles. In Tailwind v4 this one line loads everything. */
+@import "tailwindcss";
+
+/* @theme lets us add our own design tokens (usable as classes like bg-brand) */
+@theme {
+  --color-brand: #059669;
+  --color-brand-dark: #047857;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Smooth scrolling for in-page links */
+html {
+  scroll-behavior: smooth;
+}
